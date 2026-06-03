@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beranda - Wisata Yogyakarta</title>
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #ffeef8; /* pinky soft background */
+      color: #5a4b81;
+      margin: 0;
+      padding: 0; 
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    body.loaded {
+      opacity: 1;
+    }  
+    header {
+      background: #ffb6d9;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      border-radius: 0 0 20px 20px;
+    }
+    nav {
+      background: #ffd6eb;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #5a4b81;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+      text-align: center;
+      opacity: 0; /* awalnya transparan */
+      transition: opacity 2s ease-in-out;
+    }
+    section.show {
+      opacity: 1; /* muncul pelan */ 
+    }
+    .banner {
+      width: 50%;
+      margin: auto;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255,182,217,0.5);
+    }
+    button {
+  background: #ffb6d9;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  box-shadow: 0 0 10px rgba(255,182,217,0.5);
+}
+button:hover {
+  background: #e89ac7;
+}
+
+
+    footer {
+  background: #ffd6eb;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  color: #ffffff;
+  border-radius: 20px 20px 0 0;
+  margin-top: 30px;
+  box-shadow: 0 -2px 10px rgba(255,182,217,0.4);
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    .✦ ݁˖ 𝕾𝖎𝖘𝖙𝖊𝖒 𝕴𝖓𝖋𝖔𝖗𝖒𝖆𝖘𝖎 𝕻𝖆𝖗𝖎𝖜𝖎𝖘𝖆𝖙𝖆 𝖄𝖔𝖌𝖞𝖆𝖐𝖆𝖗𝖙𝖆 .✦ ݁˖
+  </header>
+
+  <nav>
+    <a href="tugasAkhir.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="artikel.html">Artikel</a>
+    <a href="bukutamu.html">Buku Tamu</a>
+  </nav>
+
+  <section id="beranda">
+    <h2>୨୧ ── Welcome To Yogyakarta ── ୨୧ </h2>
+    <img src="pict/banner.png" alt="Banner Wisata" class="banner" id="slider">
+    <p>Website ini berisi kumpulan kenangan manis dan perjalanan kecil di yogyakarta, 
+        kota kecil dengan langit senja yang manis, jalanan penuh cerita, dan momen yang selalu 
+        ingin diulang lagi ♡ dari hangatnya malioboro di malam hari, cantiknya sunset 
+        parangtritis, megahnya candi prambanan, sampai gemerlap lampu heha sky view ✧ 
+        semuanya terasa seperti halaman dari diary paling indah yang penuh warna, tawa, dan 
+        cerita manis “beberapa tempat tidak hanya dikunjungi, tapi juga tinggal di hati.”
+         — jogja, forever ♡</p>
+    <button onclick="alert('Baca selengkapnya tentang wisata Yogyakarta di bagian Artikel yaa !!')">Baca Selengkapnya</button>
+    <a href="artikel.html">
+    <button>Menuju Artikel</button>
+  </a>
+  </section>
+
+  <script>
+  let banners = [
+    "pict/banner.png",
+    "pict/banner1.png",
+    "pict/banner2.png"
+  ];
+  let index = 0;
+  setInterval(() => {
+    document.getElementById("slider").src = banners[index];
+    index = (index + 1) % banners.length;
+  }, 3000); 
+
+
+  window.onload = () => {
+    document.body.classList.add("loaded");
+  };
+  window.onload = () => {
+    document.querySelectorAll("section").forEach(sec => {
+      sec.classList.add("show"); // bikin semua section muncul
+    });
+  };
+
+  document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", e => {
+      if (link.getAttribute("href") && link.getAttribute("href").endsWith("profil.html")) {
+        e.preventDefault();
+        document.body.classList.remove("loaded"); // fade-out
+        setTimeout(() => {
+          window.location.href = link.href; // pindah halaman
+        }, 500);
+      }
+    });
+  });
+</script>
+
+  <footer>
+  <p>── .✦ 𝑵𝒂𝒓𝒂 𝑿 𝑺𝑰𝑱𝑨 2  |  𝑺𝒎𝒌𝒏 2 𝒀𝒐𝒈𝒚𝒂𝒌𝒂𝒓𝒕𝒂 ✦. ── </p>
+</footer>

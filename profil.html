@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profil - Wisata Yogyakarta</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffeef8;
+      color: #5a4b81;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #ffb6d9;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      border-radius: 0 0 20px 20px;
+    }
+    nav {
+      background: #ffd6eb;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #5a4b81;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+      text-align: center;
+      opacity: 0; /* awalnya transparan */
+      transition: opacity 2s ease-in-out;
+    }
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #ffb6d9;
+      box-shadow: 0 0 10px rgba(255,182,217,0.5);
+      margin-bottom: 15px;
+    }.data-table, .extra-table {
+  border-collapse: collapse;
+  width: 60%;
+  margin: 20px auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,182,217,0.5);
+}
+
+.data-table th, .data-table td,
+.extra-table th, .extra-table td {
+  border: 1px solid #ffb6d9;
+  padding: 10px;
+  text-align: center;
+  color: #5a4b81;
+}
+
+.extra-table th {
+  background: #ffd6eb;
+  color: #5a4b81;
+  font-size: 18px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffb6d9;
+  color: white;
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 0 8px rgba(255,182,217,0.4);
+  transition: transform 0.3s;
+}
+
+.badge:hover {
+  transform: scale(1.1);
+  background: #e89ac7;
+}
+
+    footer {
+      background: #ffd6eb;
+      text-align: center;
+      padding: 15px;
+      font-size: 18px;
+      color: #ffffff;
+      border-radius: 20px 20px 0 0;
+      margin-top: 30px;
+      box-shadow: 0 -2px 10px rgba(255,182,217,0.4);
+    }
+    button {
+      background: #ffb6d9;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 15px;
+      box-shadow: 0 0 10px rgba(255,182,217,0.5);
+    }
+    button:hover {
+      background: #e89ac7;
+    }
+    .card-section {
+  width: 70%;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,182,217,0.5);
+  padding: 20px;
+}
+
+.card-section h3 {
+  color: #ff69b4;
+  margin-bottom: 10px;
+}
+
+.card-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card-item {
+  background: #ffeef8;
+  border-radius: 15px;
+  box-shadow: 0 0 8px rgba(255,182,217,0.4);
+  width: 120px;
+  padding: 10px;
+  transition: transform 0.3s;
+}
+
+.card-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.card-item p {
+  font-size: 14px;
+  color: #5a4b81;
+  font-weight: 500;
+}
+
+.card-item:hover {
+  transform: scale(1.1);
+}
+
+  </style>
+</head>
+<body>
+  <header>
+   .☘︎ ݁˖   𝕯𝖚𝖓𝖎𝖆 𝕶𝖊𝖈𝖎𝖑 𝕹𝖆𝖗𝖆  .☘︎ ݁˖
+  </header>
+
+  <nav>
+    <a href="beranda.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="artikel.html">Artikel</a>
+    <a href="bukutamu.html">Buku Tamu</a>
+  </nav>
+
+  <section id="profil">
+  <a href="pict/face/nanaee.jpeg">
+    <img src="pict/face/nanaee.jpeg" alt="Foto Profil" class="profile-pic">
+  </a> 
+  <h2>Haii, selamat datang di halaman kecil milik Nara. halaman ini berisi sedikit yang Nara suka. Mungkin terlihat sederhana, tapi setiap bagian di sini punya kenangannya sendiri. terima kasih sudah mampir ke dunia kecilku, semoga kamu nyaman berlama-lama di sini ♡</h2>
+
+  <!-- Tabel Data Utama -->
+  <table class="data-table">
+    <tr><th>Data</th><th>Keterangan</th></tr>
+    <tr><td>Nama</td><td>Radita Purnama Ningrum. ( Nara )</td></tr>
+    <tr><td>Kelas</td><td>X SIJA 2</td></tr>
+    <tr><td>Sekolah</td><td>SMKN 2 Yogyakarta</td></tr>
+  </table>
+<!-- Tabel Hobi & Skill -->
+<div class="card-section">
+  <h3>⋆.˚ 𝕳𝖔𝖇𝖎 ⋆.˚</h3>
+  <div class="card-grid">
+    <div class="card-item">
+      <a href="pict/hobi & skill/Novelpinky.png"><img src="pict/hobi & skill/Novelpinky.png" alt="Novel"></a> 
+      <p>Membaca Novel</p>
+    </div>
+    <div class="card-item">
+      <a href="pict/hobi & skill/Musikpinky.png"><img src="pict/hobi & skill/Musikpinky.png" alt="Musik"></a> 
+      <p>Mendengarkan Music</p>
+    </div>
+    <div class="card-item">
+      <a href="pict/hobi & skill/Koleksi.png"><img src="pict/hobi & skill/Koleksi.png" alt="Koleksi"></a>
+      <p>Koleksi barang kecil yang menurut aku “lucu bangettt” padahal ga penting</p>
+    </div>
+  </div>
+
+  <h3>｡𖦹°‧ 𝕾𝖐𝖎𝖑𝖑 ｡𖦹°‧</h3>
+  <div class="card-grid">
+    <div class="card-item">
+      <a href="pict/hobi & skill/Editing.png"><img src="pict/hobi & skill/Editing.png" alt="Editing"></a>
+      <p>Editing</p>
+    </div>
+    <div class="card-item">
+      <a href="pict/hobi & skill/Drawing.jpeg"><img src="pict/hobi & skill/Drawing.jpeg" alt="Menggambar"></a>
+      <p>Menggambar</p>
+    </div>
+  </div>
+</div>
+
+  </table>
+
+<a href="bukutamu.html">
+  <button>Menuju Buku Tamu</button>
+</a>
+
+  </section>
+
+  
+  <footer>
+    <p>── .✦ 𝑵𝒂𝒓𝒂 𝑿 𝑺𝑰𝑱𝑨 2  |  𝑺𝒎𝒌𝒏 2 𝒀𝒐𝒈𝒚𝒂𝒌𝒂𝒓𝒕𝒂 ✦. ── </p>
+  </footer>
+
+  <script>
+    // Animasi fade-in saat halaman dibuka
+    window.onload = function() {
+      document.getElementById("profil").style.opacity = 1;
+    }
+  document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", e => {
+      if (link.getAttribute("href") && link.getAttribute("href").endsWith(".html")) {
+        e.preventDefault();
+        document.body.classList.remove("loaded"); // fade-out
+        setTimeout(() => {
+          window.location.href = link.href; // pindah halaman
+        }, 500);
+      }
+    });
+  });
+  </script>
+</body>
+</html>
